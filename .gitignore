@@ -1,0 +1,14 @@
+# OS / desktop-environment junk
+.DS_Store
+Thumbs.db
+.directory
+
+# Editor
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
