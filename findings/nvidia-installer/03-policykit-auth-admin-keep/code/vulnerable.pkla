@@ -1,0 +1,12 @@
+# As shipped:
+# /var/lib/polkit-1/localauthority/50-local.d/pardus-nvidia-installer-group.pkla
+#
+# ResultAny=yes means: every member of the pardus-nvidia-installer group may run
+# the action with NO authentication, from any session (active, inactive, remote).
+
+[Pardus Nvidia Installer]
+Identity=unix-group:pardus-nvidia-installer
+Action=tr.org.pardus.pkexec.pardus-nvidia-installer
+ResultAny=yes
+ResultInactive=yes
+ResultActive=yes

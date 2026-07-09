@@ -1,0 +1,12 @@
+// Proposed fix: replace the permissive .pkla with a modern polkit rule
+// (polkit 0.106+ / 126 compatible). Group membership no longer grants
+// passwordless root; administrator authentication is always required.
+//
+// Install as: /etc/polkit-1/rules.d/50-pardus-nvidia-installer.rules
+
+polkit.addRule(function(action, subject) {
+    if (action.id == "tr.org.pardus.pkexec.pardus-nvidia-installer" &&
+        subject.isInGroup("pardus-nvidia-installer")) {
+        return polkit.Result.AUTH_ADMIN;
+    }
+});
