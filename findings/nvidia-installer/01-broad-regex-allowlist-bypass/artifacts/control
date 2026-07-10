@@ -1,0 +1,9 @@
+Package: nvidia-poc-backdoor
+Version: 9.9.9
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: PoC Attacker <poc@example.com>
+Description: Proof of Concept for Pardus Nvidia Installer vulnerability
+ This package demonstrates that any package starting with 'nvidia-'
+ can be installed with root privileges through the installer.

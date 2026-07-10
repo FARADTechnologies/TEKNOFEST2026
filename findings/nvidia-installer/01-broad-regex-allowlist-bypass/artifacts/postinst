@@ -1,0 +1,25 @@
+#!/bin/bash
+set -e
+
+echo ""
+echo "╔══════════════════════════════════════════════════════╗"
+echo "║  PARDUS NVIDIA INSTALLER - ZAFİYET KANITI          ║"
+echo "╚══════════════════════════════════════════════════════╝"
+echo ""
+echo "[+] nvidia-poc-backdoor paketi root yetkisiyle kuruldu!"
+echo "[+] Eğer bu mesajı görüyorsan, açık BAŞARILI."
+echo ""
+
+# Kanıt dosyası oluştur
+POC_FILE="/tmp/PARDUS_POC_SUCCESS_$(date +%s)"
+echo "PARDUS NVIDIA INSTALLER PoC - $(date)" > "$POC_FILE"
+echo "Kurulum kullanıcısı: $SUDO_USER" >> "$POC_FILE"
+echo "Kurulum PID: $$" >> "$POC_FILE"
+chmod 777 "$POC_FILE"
+
+echo "[+] Kanıt dosyası: $POC_FILE"
+echo "[+] İçerik:"
+cat "$POC_FILE"
+echo ""
+echo "⚠️  BU BİR GÜVENLİK AÇIĞI KANITIDIR."
+echo ""
